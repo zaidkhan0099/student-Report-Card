@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Report Card</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Quaid-i-Azam University (QAU), Islamabad Report Card</h1>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search student by name (e.g., Ahmad)">
+            <button id="search-btn">Search</button>
+            <div id="error-message" class="error"></div>
+        </div>
+    </header>
+    
+    <main>
+        <div id="students-container" class="students-grid">
+          
+        </div>
+    </main>
+    
+
+    <div id="result-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-modal" class="close">&times;</span>
+            <h2 id="modal-title">Student Results</h2>
+            <div id="modal-body">
+               
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
